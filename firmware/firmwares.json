@@ -1,23 +1,23 @@
 [
   {
-    "name": "Cubot v1.4.1",
-    "file": "cubot_v1.4.1_merged.bin",
+    "name": "Cubot v1.4.3",
+    "file": "cubot_v1.4.3_merged.bin",
     "address": "0x0",
     "size": 10297733,
-    "sha256": "8742921b7ed5285275eb208908829d536200d9d070e717487c57be6e914bc307",
+    "sha256": "7836fdd54e050bd538224f3cec7e371fa0b46573684def7e6b3664d63cf59c20",
     "date": "2026-11-30",
-    "notes": "Replies straight from the agent in its default Chinese (no language switching, less lag). Timers, alarms, steps and the light by voice.",
+    "notes": "Hears you again: one shared microphone stream instead of closing/reopening it (it read silence), and \"Hey Cubot\" listens all the time again by default.",
     "latest": true,
     "board": "Waveshare ESP32-S3-Touch-AMOLED-2.06"
   },
   {
-    "name": "FishWatch v0.9.11",
-    "file": "fishwatch_v0.9.11_merged.bin",
+    "name": "FishWatch v0.9.12",
+    "file": "fishwatch_v0.9.12_merged.bin",
     "address": "0x0",
     "size": 7827682,
-    "sha256": "ff977a93e43d49e39432381c00e7f12630e8a12548bb428d47043be57e31cd1a",
+    "sha256": "91e55693dac65c5b11da014b7a5c82b722a64805159d834862ea45e117ff3de7",
     "date": "2026-11-30",
-    "notes": "FishWatch（原本的全部功能）最新版：修好开机时麦克风没声音的问题（打开语音唤醒时）。",
+    "notes": "FishWatch（原本的全部功能）最新版：麦克风只打开一次，不再出现没声音／一直在听的问题。",
     "latest": false,
     "board": "Waveshare ESP32-S3-Touch-AMOLED-2.06"
   },
