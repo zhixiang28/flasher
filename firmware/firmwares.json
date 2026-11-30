@@ -1,12 +1,12 @@
 [
   {
-    "name": "Cubot v1.1.0",
-    "file": "cubot_v1.1.0_merged.bin",
+    "name": "Cubot v1.2.0",
+    "file": "cubot_v1.2.0_merged.bin",
     "address": "0x0",
     "size": 10297733,
-    "sha256": "65ca855bc33b3096fb39544d669a031c2ffeccac07074467bae097dc18cf2eda",
+    "sha256": "417a8e36faaa9bb83008e7f0a2b27a320471738973345fb74db39cad1ce52d14",
     "date": "2026-11-30",
-    "notes": "Say \"Hey Cubot\" (or press PWR). Fixes the silent microphone; she says \"Hi, I'm Cubot!\" out loud; only Cubot runs (no FishWatch background jobs).",
+    "notes": "Language setting (Auto / English / 中文). Made for the wrist: eyes follow your wrist and your finger, raise to look at her, turn away and she naps, she bounces when you walk.",
     "latest": true,
     "board": "Waveshare ESP32-S3-Touch-AMOLED-2.06"
   },
