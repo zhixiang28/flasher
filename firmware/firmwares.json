@@ -1,23 +1,23 @@
 [
   {
-    "name": "Cubot v1.0.3",
-    "file": "cubot_v1.0.3_merged.bin",
+    "name": "Cubot v1.1.0",
+    "file": "cubot_v1.1.0_merged.bin",
     "address": "0x0",
-    "size": 7827808,
-    "sha256": "359a049c93b9a11dbd2a9cccdb0735879fe19f2c184bc7a8515d9b34ba61f077",
+    "size": 10297733,
+    "sha256": "65ca855bc33b3096fb39544d669a031c2ffeccac07074467bae097dc18cf2eda",
     "date": "2026-11-30",
-    "notes": "Fixes the start-up crash (which also turned sound off via safe mode), hears quiet voices, live mic level, sound on/off + volume in settings (BOOT), no fish tank behind Cubot.",
+    "notes": "Say \"Hey Cubot\" (or press PWR). Fixes the silent microphone; she says \"Hi, I'm Cubot!\" out loud; only Cubot runs (no FishWatch background jobs).",
     "latest": true,
     "board": "Waveshare ESP32-S3-Touch-AMOLED-2.06"
   },
   {
-    "name": "FishWatch v0.9.10",
-    "file": "fishwatch_v0.9.10_merged.bin",
+    "name": "FishWatch v0.9.11",
+    "file": "fishwatch_v0.9.11_merged.bin",
     "address": "0x0",
     "size": 7827682,
-    "sha256": "e45f0b7054ea3405994f521a7eec8778052b764f4b91ff9c312b7db86a944f19",
+    "sha256": "ff977a93e43d49e39432381c00e7f12630e8a12548bb428d47043be57e31cd1a",
     "date": "2026-11-30",
-    "notes": "FishWatch（原本的全部功能）最新版：小智免按键更容易听到你、显示麦克风音量。",
+    "notes": "FishWatch（原本的全部功能）最新版：修好开机时麦克风没声音的问题（打开语音唤醒时）。",
     "latest": false,
     "board": "Waveshare ESP32-S3-Touch-AMOLED-2.06"
   },
