@@ -1,23 +1,23 @@
 [
   {
-    "name": "Cubot v1.0.1",
-    "file": "cubot_v1.0.1_merged.bin",
+    "name": "Cubot v1.0.2",
+    "file": "cubot_v1.0.2_merged.bin",
     "address": "0x0",
     "size": 7827808,
-    "sha256": "37a6ab93563fc09237e1101a0220db77fb77d5759da44afd53e4ab1e0bf68043",
+    "sha256": "10fec69c34886bb762da61ef18a189c74cd109456ff2f2e88930621ecddb894a",
     "date": "2026-11-30",
-    "notes": "Cubot hears you now: the watch detects when you start and stop talking (\"Jarvis\" or PWR, then just speak). English AI, smart-light control, Cubot phone page.",
+    "notes": "Fixes the crash at start-up (Jarvis wake word), hears quiet voices, live mic level while listening, no fish tank behind Cubot.",
     "latest": true,
     "board": "Waveshare ESP32-S3-Touch-AMOLED-2.06"
   },
   {
-    "name": "FishWatch v0.9.9",
-    "file": "fishwatch_v0.9.9_merged.bin",
+    "name": "FishWatch v0.9.10",
+    "file": "fishwatch_v0.9.10_merged.bin",
     "address": "0x0",
     "size": 7827682,
-    "sha256": "d29d10e06f66fb2017ad5ed61a710ae2cf4edc525d67a3d2781da02668c02549",
+    "sha256": "e45f0b7054ea3405994f521a7eec8778052b764f4b91ff9c312b7db86a944f19",
     "date": "2026-11-30",
-    "notes": "FishWatch（原本的全部功能）最新版：小智免按键会自己听出你开始／说完，不再听不到。",
+    "notes": "FishWatch（原本的全部功能）最新版：小智免按键更容易听到你、显示麦克风音量。",
     "latest": false,
     "board": "Waveshare ESP32-S3-Touch-AMOLED-2.06"
   },
