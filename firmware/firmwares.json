@@ -1,12 +1,12 @@
 [
   {
-    "name": "Cubot v1.3.0",
-    "file": "cubot_v1.3.0_merged.bin",
+    "name": "Cubot v1.3.1",
+    "file": "cubot_v1.3.1_merged.bin",
     "address": "0x0",
     "size": 10297733,
-    "sha256": "9e421120cdb07fb3e926dfe90cbc3d7e7ccb2a5048c115208a36d527dfad0361",
+    "sha256": "89b1e6e6f79b8b31cce5c1d558e62f5187bb229145f29430334295ae67e39c2f",
     "date": "2026-11-30",
-    "notes": "Power saving: \"Hey Cubot\" listens only while the screen is on (raise your wrist), fewer screen updates, dims when idle, screen off sooner when she naps, slower Bluetooth adverts, WiFi only when needed.",
+    "notes": "Language setting really works now (the watch re-speaks replies in the chosen language). Power saving: \"Hey Cubot\" listens while the screen is on, dims when idle, sleeps sooner, fewer screen updates, slower Bluetooth adverts.",
     "latest": true,
     "board": "Waveshare ESP32-S3-Touch-AMOLED-2.06"
   },
