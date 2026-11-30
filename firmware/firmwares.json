@@ -1,12 +1,12 @@
 [
   {
-    "name": "Cubot v1.3.1",
-    "file": "cubot_v1.3.1_merged.bin",
+    "name": "Cubot v1.4.0",
+    "file": "cubot_v1.4.0_merged.bin",
     "address": "0x0",
     "size": 10297733,
-    "sha256": "89b1e6e6f79b8b31cce5c1d558e62f5187bb229145f29430334295ae67e39c2f",
+    "sha256": "3d1842498c2c1f7d54ce04f57e6939e2e80799df2ca17c3ef2409c0aa4d49a78",
     "date": "2026-11-30",
-    "notes": "Language setting really works now (the watch re-speaks replies in the chosen language). Power saving: \"Hey Cubot\" listens while the screen is on, dims when idle, sleeps sooner, fewer screen updates, slower Bluetooth adverts.",
+    "notes": "Ask Cubot by voice: timers, alarms (set / list / delete) and today's steps. Step counting is back, shown at the top.",
     "latest": true,
     "board": "Waveshare ESP32-S3-Touch-AMOLED-2.06"
   },
