@@ -1,12 +1,12 @@
 [
   {
-    "name": "Cubot v1.0.2",
-    "file": "cubot_v1.0.2_merged.bin",
+    "name": "Cubot v1.0.3",
+    "file": "cubot_v1.0.3_merged.bin",
     "address": "0x0",
     "size": 7827808,
-    "sha256": "10fec69c34886bb762da61ef18a189c74cd109456ff2f2e88930621ecddb894a",
+    "sha256": "359a049c93b9a11dbd2a9cccdb0735879fe19f2c184bc7a8515d9b34ba61f077",
     "date": "2026-11-30",
-    "notes": "Fixes the crash at start-up (Jarvis wake word), hears quiet voices, live mic level while listening, no fish tank behind Cubot.",
+    "notes": "Fixes the start-up crash (which also turned sound off via safe mode), hears quiet voices, live mic level, sound on/off + volume in settings (BOOT), no fish tank behind Cubot.",
     "latest": true,
     "board": "Waveshare ESP32-S3-Touch-AMOLED-2.06"
   },
