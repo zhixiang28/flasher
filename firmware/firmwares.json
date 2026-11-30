@@ -1,12 +1,12 @@
 [
   {
-    "name": "Cubot v1.2.0",
-    "file": "cubot_v1.2.0_merged.bin",
+    "name": "Cubot v1.3.0",
+    "file": "cubot_v1.3.0_merged.bin",
     "address": "0x0",
     "size": 10297733,
-    "sha256": "417a8e36faaa9bb83008e7f0a2b27a320471738973345fb74db39cad1ce52d14",
+    "sha256": "9e421120cdb07fb3e926dfe90cbc3d7e7ccb2a5048c115208a36d527dfad0361",
     "date": "2026-11-30",
-    "notes": "Language setting (Auto / English / 中文). Made for the wrist: eyes follow your wrist and your finger, raise to look at her, turn away and she naps, she bounces when you walk.",
+    "notes": "Power saving: \"Hey Cubot\" listens only while the screen is on (raise your wrist), fewer screen updates, dims when idle, screen off sooner when she naps, slower Bluetooth adverts, WiFi only when needed.",
     "latest": true,
     "board": "Waveshare ESP32-S3-Touch-AMOLED-2.06"
   },
